@@ -67,7 +67,7 @@ The Display_Name_And_Color function writes the name in black on a white backgrou
  
 ## 4. Demonstration
  
-- [Image Processing Demo](ADD_YOUTUBE_LINK_HERE) - Shows S1 cycling between the cat and Pikachu images, and S2 alternating between the edge-detected image and the name and favorite color screen.
+- [Image Processing Demo](https://youtu.be/6NOAGLi_BCI?is=q1HkMyxK9_nSpIqG) - Shows S1 cycling between the cat and Pikachu images, and S2 alternating between the edge-detected image and the name and favorite color screen.
  
 ## 5. Known Issues or Limitations
  
